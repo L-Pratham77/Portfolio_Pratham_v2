@@ -8,41 +8,63 @@ import '../styles/global.css';
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Primary Meta Tags -->
-  <meta name="description" content="Portfolio of Pratham Sharma — Electronics & Instrumentation Engineer, Robotics Developer, and AI/ML Enthusiast from Thapar University.">
-  <meta name="keywords" content="Pratham Sharma, Electronics Engineer, IoT, Robotics, AI, ML, Software Developer, Thapar University, Ludhiana">
+  <meta name="description" content="Portfolio of Pratham Sharma — B.Tech Electronics Instrumentation & Control (Minor in CSE) at Thapar Institute. Robotics, STM32 Embedded Systems, Autonomous Drones, and Explainable/Quantum AI.">
+  <meta name="keywords" content="Pratham Sharma, Electronics Instrumentation Engineer, Robotics, ROS2, STM32, Embedded Systems, Autonomous Systems, Explainable AI, Quantum ML, Thapar Institute, Ludhiana">
   <meta name="author" content="Pratham Sharma">
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pratham Sharma | Electronics & AI Engineer">
-  <meta property="og:description" content="Explore my projects in Robotics, AI/ML, and Embedded Systems.">
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/68536590?v=4">
-  <meta property="og:image:alt" content="Pratham Sharma Avatar">
+  <meta property="og:url" content="https://109pratham77.tech/">
+  <meta property="og:title" content="Pratham Sharma | Robotics, Embedded Systems & AI Engineer">
+  <meta property="og:description" content="Explore projects in 3-DOF Delta Robots, XAI Autonomous Rovers, Drone Flight Control, and Quantum Machine Learning.">
+  <meta property="og:image" content="https://109pratham77.tech/Plight.png">
+  <meta property="og:image:alt" content="Pratham Sharma Logo">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pratham Sharma | Electronics & AI Engineer">
-  <meta name="twitter:description" content="Explore my projects in Robotics, AI/ML, and Embedded Systems.">
-  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/68536590?v=4">
-  <title>Pratham Sharma | Portfolio</title>
-  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="twitter:title" content="Pratham Sharma | Robotics, Embedded Systems & AI Engineer">
+  <meta name="twitter:description" content="Explore projects in 3-DOF Delta Robots, XAI Autonomous Rovers, Drone Flight Control, and Quantum Machine Learning.">
+  <meta name="twitter:image" content="https://109pratham77.tech/Plight.png">
+
+  <title>Pratham Sharma | Robotics, Embedded Systems & AI</title>
+  <link rel="icon" type="image/png" href="/Plight.png">
+  <link rel="apple-touch-icon" href="/Plight.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash before hydration -->
+  <script is:inline>
+    (function () {
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'light') {
+          document.documentElement.classList.add('light-theme');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- JSON-LD Schema for SEO -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Pratham Sharma",
-    "jobTitle": "Electronics & Instrumentation Engineer",
-    "description": "B.Tech Electronics & Instrumentation student at Thapar Institute. Robotics, AI/ML, IoT Developer.",
-    "alumniOf": "Thapar Institute of Engineering & Technology",
-    "email": "psharma9_be23@thapar.edu",
+    "url": "https://109pratham77.tech/",
+    "jobTitle": "Electronics Instrumentation & Control Engineer | Robotics & AI Developer",
+    "description": "B.Tech Electronics Instrumentation & Control student with a Minor in Computer Science & Engineering at Thapar Institute of Engineering & Technology.",
+    "alumniOf": "Thapar Institute of Engineering and Technology",
+    "email": "mailto:109pratham77@gmail.com",
+    "telephone": "+916283367123",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ludhiana",
+      "addressCountry": "IN"
+    },
     "sameAs": [
       "https://github.com/L-Pratham77",
-      "https://www.linkedin.com/in/pratham77/"
+      "https://www.linkedin.com/in/pratham77/",
+      "https://109pratham77.tech/"
     ]
   }
   </script>

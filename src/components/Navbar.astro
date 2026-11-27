@@ -1,19 +1,24 @@
 <!-- Navigation -->
-  <nav id="navbar">
-    <div class="nav-logo">
-      <span class="logo-bracket">&lt;</span>
-      <span class="logo-name">PS</span>
-      <span class="logo-bracket">/&gt;</span>
-    </div>
-    <ul class="nav-links">
-      <li><a href="#home" class="nav-link active">Home</a></li>
-      <li><a href="#about" class="nav-link">About</a></li>
-      <li><a href="#skills" class="nav-link">Skills</a></li>
-      <li><a href="#projects" class="nav-link">Projects</a></li>
-      <li><a href="#github" class="nav-link">GitHub</a></li>
-      <li><a href="#certifications" class="nav-link">Certs</a></li>
-      <li><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
+<nav id="navbar" aria-label="Primary Navigation">
+  <a href="#home" class="nav-logo" aria-label="Pratham Sharma Home">
+    <span class="brand-logo-wrap">
+      <img src="/Plight.png" alt="Pratham Sharma Logo" class="brand-logo-img" width="36" height="36" />
+    </span>
+    <span class="brand-logo-text">Pratham<span class="brand-dot">.</span></span>
+  </a>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#github" class="nav-link">GitHub</a></li>
+    <li><a href="#certifications" class="nav-link">Certs</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
     <div class="theme-switch-wrapper">
       <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark mode">
         <div class="toggle-track">
@@ -23,9 +28,8 @@
         </div>
       </button>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
-  </nav>
-
-  
+  </div>
+</nav>

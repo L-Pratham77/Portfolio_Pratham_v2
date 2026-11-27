@@ -1,194 +1,259 @@
 <!-- Projects Section -->
-  <section id="projects" class="projects-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">WHAT I'VE BUILT</span>
-        <h2 class="section-title">Projects</h2>
-        <div class="section-line"></div>
-      </div>
+<section id="projects" class="projects-section section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">WHAT I'VE BUILT</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="section-line"></div>
+    </div>
 
-      <!-- Projects Category Filter -->
-      <div class="projects-filter-bar reveal">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="robotics">🤖 Robotics</button>
-        <button class="filter-btn" data-filter="ai-ml">🧠 AI/ML</button>
-        <button class="filter-btn" data-filter="iot">⚡ IoT</button>
-        <button class="filter-btn" data-filter="embedded">⚙️ Embedded</button>
-      </div>
+    <!-- Projects Category Filter -->
+    <div class="projects-filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All (4)</button>
+      <button class="filter-btn" data-filter="robotics">🤖 Robotics</button>
+      <button class="filter-btn" data-filter="embedded">⚙️ Embedded &amp; Control</button>
+      <button class="filter-btn" data-filter="ai-ml">🧠 AI / ML</button>
+      <button class="filter-btn" data-filter="quantum">⚛️ Quantum</button>
+    </div>
 
-      <div class="projects-grid">
+    <div class="projects-grid">
+      <!-- Project 1 (Featured): 3-DOF Delta Parallel Robot -->
+      <article
+        class="project-card glass-card reveal featured"
+        data-category="robotics embedded"
+        data-details-icon="🦾"
+        data-details-image="/images/projects/delta-robot.jpg"
+        data-details-date="Jan 2026 – Present"
+        data-details-org="Embedded Systems · Robotics · Control Systems · STM32"
+        data-details-title="Master–Slave Teleoperation of a 3-DOF Delta Parallel Robot"
+        data-details-desc="Designed and built a low-cost 3-DOF Delta parallel robot with a real-time master–slave teleoperation architecture. Derived complete analytical forward/inverse kinematics, Jacobian modelling, and singularity analysis running on STM32F411CEU6 C/C++ firmware, validated in MATLAB/Simulink Simscape Multibody and paired with a Python live telemetry dashboard."
+        data-details-tech="STM32F411CEU6, C/C++, Embedded Systems, Inverse/Forward Kinematics, Jacobian Modelling, Fusion 360, MATLAB/Simulink, Simscape Multibody, Python, UART/Wi-Fi, UDP Telemetry, Closed-Loop Servo Control"
+        data-details-link="https://drive.google.com/drive/folders/1ZG3qce9-zCwdvs8f8mCYctG9PcZqfV3N"
+        data-details-link-label="Project Documentation ↗"
+        data-details-bullets="Designed and developed a low-cost 3-DOF Delta parallel robot with a master–slave teleoperation architecture for real-time robotic manipulation.;Derived and implemented analytical inverse kinematics, forward kinematics, Jacobian modelling, and singularity analysis for the Delta mechanism.;Developed embedded firmware in C/C++ on the STM32F411CEU6 microcontroller for real-time kinematic computation and closed-loop servo control.;Designed the mechanical assembly using Fusion 360, incorporating 3D-printed components, an acrylic base, and stainless-steel linkage mechanisms.;Simulated and validated robot kinematics, joint behavior, torque response, and reachable workspace using MATLAB/Simulink Simscape Multibody.;Developed a Python-based monitoring dashboard for real-time joint angles, Cartesian XYZ coordinates, and sensor telemetry.;Implemented UART/Wi-Fi communication with UDP-based telemetry, achieving sub-100 ms master-to-slave latency during testing."
+      >
+        <div class="project-media" role="button" tabindex="0" aria-label="View details for Master–Slave Teleoperation of a 3-DOF Delta Parallel Robot">
+          <img
+            src="/images/projects/delta-robot.jpg"
+            alt="3-DOF Delta Parallel Robot with STM32 controller and stainless-steel parallel linkages"
+            loading="eager"
+          />
+          <span class="project-badge">Featured · Ongoing</span>
+        </div>
 
-        <!-- Project 1 -->
-        <div class="project-card glass-card reveal featured" data-category="robotics ai-ml" data-details-icon="🌾"
-          data-details-date="Jun 2025" data-details-org="Thapar Institute"
-          data-details-title="XAI Autonomous Rover — Crop Disease Detection"
-          data-details-desc="An explainable AI autonomous rover built to diagnose crop health issues using computer vision and deep learning models. By implementing ROS2 (Robot Operating System), OpenCV, and YOLO, the rover scans fields, processes camera frames in real time, and translates image coordinates into world physical coordinates for precise location mapping of diseased crops."
-          data-details-tech="ROS2, Raspberry Pi 5, OpenCV, YOLO, ResNet, Python, PyTorch, LiDAR, TurtleBot3"
-          data-details-bullets="Designed a modular ROS2 navigation package for smooth pathfinding and terrain traversal;Developed a custom coordinate mapping algorithm using camera calibration matrix to compute exact physical distance;Integrated YOLOv8 and ResNet architectures achieving 94% classification accuracy;Created an offline image pipeline buffering images when connectivity drops and syncing back on connection">
-          <div class="project-badge">Featured</div>
+        <div class="project-body">
+          <div class="project-header">
+            <div class="project-icon-wrap">🦾</div>
+            <div class="project-meta">
+              <span class="project-date">Jan 2026 – Present</span>
+              <span class="project-org">STM32 · Control Systems</span>
+            </div>
+          </div>
+
+          <h3 class="project-title">Master–Slave Teleoperation of a 3-DOF Delta Parallel Robot</h3>
+          <p class="project-desc">
+            Low-cost 3-DOF Delta parallel robot with real-time master–slave teleoperation, analytical kinematics on STM32F411CEU6 firmware, Simscape Multibody validation, and sub-100 ms UDP telemetry.
+          </p>
+
+          <div class="project-tech">
+            <span>STM32F411</span>
+            <span>C / C++</span>
+            <span>Kinematics</span>
+            <span>Fusion 360</span>
+            <span>Simscape</span>
+            <span>Python UDP</span>
+          </div>
+
+          <div class="project-bullets">
+            <div class="bullet">✅ Analytical IK/FK, Jacobian modelling &amp; singularity analysis</div>
+            <div class="bullet">✅ Real-time closed-loop C/C++ firmware on STM32F411CEU6</div>
+            <div class="bullet">✅ Fusion 360 CAD + MATLAB/Simulink Simscape Multibody validation</div>
+            <div class="bullet">✅ Sub-100 ms master-to-slave latency via UART/Wi-Fi UDP &amp; Python dashboard</div>
+          </div>
+
+          <div class="project-card-actions">
+            <button class="project-details-btn" type="button">View Details &rarr;</button>
+            <a href="https://drive.google.com/drive/folders/1ZG3qce9-zCwdvs8f8mCYctG9PcZqfV3N" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+              Docs ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: XAI Autonomous Rover & Robotic Arm -->
+      <article
+        class="project-card glass-card reveal"
+        data-category="robotics ai-ml embedded"
+        data-details-icon="🌾"
+        data-details-image="/images/projects/xai-rover.jpg"
+        data-details-date="Jun 2025"
+        data-details-org="ROS2 · Python · YOLOv8 · ResNet · Explainable AI"
+        data-details-title="XAI Autonomous Rover & Robotic Arm for Crop Disease Detection"
+        data-details-desc="An autonomous six-wheel rocker-bogie agricultural rover equipped with a 4-DOF robotic arm for targeted crop disease and pest diagnosis. Built on a multi-node ROS2 architecture combining YOLOv8n leaf detection, OpenCV pixel-to-world mapping, SE-ResNet18 disease classification, and LIME visual explainability."
+        data-details-tech="ROS2, Python, YOLOv8n, SE-ResNet18, OpenCV, Raspberry Pi 5, ESP32, LIME Explainable AI, PyTorch, 4-DOF Robotic Arm"
+        data-details-link="https://drive.google.com/drive/folders/1GavRvVgQWoYV2-B-nk8QJlxdS6vGNFCp"
+        data-details-link-label="View Project Media ↗"
+        data-details-bullets="Developed an autonomous six-wheel rocker-bogie agricultural rover with a 4-DOF robotic arm capable of diagnosing crop health.;Built the embedded robotics hardware platform integrating Raspberry Pi 5, ESP32, six DC motors, and servo-based camera positioning.;Built a multi-node ROS2 architecture integrating YOLOv8n crop/leaf detection, OpenCV pixel-to-world mapping, and autonomous navigation for targeted plant inspection.;Trained and evaluated 5 CNN architectures on 13,011 images across 15 wheat disease categories — SE-ResNet18 achieved 84.84% test accuracy and 80.20% weighted F1-score, outperforming the baseline CNN by 34.84 percentage points.;Integrated LIME explainability for disease predictions (confidence ≥ 0.6), enabling visual identification of disease-relevant leaf regions and automated result logging."
+      >
+        <div class="project-media" role="button" tabindex="0" aria-label="View details for XAI Autonomous Rover and Robotic Arm">
+          <img
+            src="/images/projects/xai-rover.jpg"
+            alt="Autonomous six-wheel rocker-bogie agricultural rover with robotic arm scanning wheat leaves"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="project-body">
           <div class="project-header">
             <div class="project-icon-wrap">🌾</div>
             <div class="project-meta">
               <span class="project-date">Jun 2025</span>
-              <span class="project-org">Thapar Institute</span>
+              <span class="project-org">ROS2 · Explainable AI</span>
             </div>
           </div>
-          <h3 class="project-title">XAI Autonomous Rover — Crop Disease Detection</h3>
-          <p class="project-desc">An explainable AI autonomous rover for diagnosing crop health issues using advanced
-            computer vision and deep learning. Integrated ROS2, Raspberry Pi 5, and OpenCV for real-time pixel-to-world
-            coordinate mapping.</p>
+
+          <h3 class="project-title">XAI Autonomous Rover &amp; Robotic Arm for Crop Disease Detection</h3>
+          <p class="project-desc">
+            Six-wheel rocker-bogie rover with 4-DOF arm running multi-node ROS2, YOLOv8n detection, SE-ResNet18 (84.84% accuracy on 13,011 images), and LIME visual explainability.
+          </p>
+
           <div class="project-tech">
-            <span>ROS2</span><span>Raspberry Pi
-              5</span><span>OpenCV</span><span>YOLO</span><span>ResNet</span><span>Python</span>
+            <span>ROS2</span>
+            <span>YOLOv8n</span>
+            <span>SE-ResNet18</span>
+            <span>LIME XAI</span>
+            <span>RPi 5</span>
+            <span>ESP32</span>
           </div>
+
           <div class="project-bullets">
-            <div class="bullet">✅ Autonomous navigation for crop disease & pest detection</div>
-            <div class="bullet">✅ Pixel-to-world coordinate mapping with OpenCV</div>
-            <div class="bullet">✅ YOLO & ResNet for enhanced detection accuracy</div>
-            <div class="bullet">✅ Machine learning image analysis pipeline</div>
+            <div class="bullet">✅ 6-wheel rocker-bogie rover + 4-DOF arm (RPi 5 &amp; ESP32)</div>
+            <div class="bullet">✅ 84.84% accuracy / 80.20% F1 across 15 wheat disease classes</div>
+            <div class="bullet">✅ LIME explainability + OpenCV pixel-to-world mapping</div>
           </div>
-          <button class="project-details-btn">View Details &rarr;</button>
+
+          <div class="project-card-actions">
+            <button class="project-details-btn" type="button">View Details &rarr;</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Drone Flight Technology Bootcamp -->
+      <article
+        class="project-card glass-card reveal"
+        data-category="robotics embedded"
+        data-details-icon="🚁"
+        data-details-image="/images/projects/drone-flight.jpg"
+        data-details-date="Aug 2025"
+        data-details-org="SwaYaan & MeitY"
+        data-details-title="Drone Flight Technology Bootcamp"
+        data-details-desc="Intensive hands-on engineering program under the aegis of the Ministry of Electronics and Information Technology (MeitY) and SwaYaan, covering quadcopter architecture, Pixhawk flight control, IMU sensor fusion, PID attitude stabilization, autonomous flight operations, and DGCA compliance — awarded highest-scoring Award of Honor."
+        data-details-tech="Pixhawk, IMU Sensor Fusion, PID Stabilization, ESC & BLDC Motors, GPS, RC Telemetry, Waypoint Navigation, DGCA Regulations"
+        data-details-link="https://drive.google.com/drive/folders/1GavRvVgQWoYV2-B-nk8QJlxdS6vGNFCp"
+        data-details-link-label="View Certificate ↗"
+        data-details-bullets="Awarded the highest-scoring Award of Honor at Bootcamp On DFTA: Drone Flight Technology and Application under MeitY & SwaYaan.;Worked on quadcopter drone architecture, flight stabilization, and autonomous flight concepts using the Pixhawk flight controller.;Studied IMU-based sensor fusion using gyroscope, accelerometer, magnetometer, and GPS data for attitude estimation and navigation.;Implemented and analysed PID-based flight stabilization for roll, pitch, and yaw control.;Configured ESC–BLDC motor interfacing, RC communication, telemetry systems, and flight calibration procedures.;Learned autonomous flight operations including waypoint navigation, altitude hold, and return-to-home functionality along with DGCA safety regulations and no-fly zone compliance."
+      >
+        <div class="project-media" role="button" tabindex="0" aria-label="View details for Drone Flight Technology Bootcamp">
+          <img
+            src="/images/projects/drone-flight.jpg"
+            alt="Carbon-fiber quadcopter research drone with Pixhawk flight controller and GPS mast"
+            loading="lazy"
+          />
+          <span class="project-badge badge-gold">🏆 Award of Honor</span>
         </div>
 
-        <!-- Project 2 -->
-        <div class="project-card glass-card reveal" data-category="robotics embedded" data-details-icon="🚁"
-          data-details-date="Aug 2025" data-details-org="SwaYaan & MeitY"
-          data-details-title="Drone Flight Technology Bootcamp"
-          data-details-desc="Intensive training program under the Ministry of Electronics & IT (MeitY) focused on quadcopter flight stabilization, drone mechanics, sensor fusion, and autonomous flight controls. The project involved writing customized PID loops for flight controllers, calibrating IMUs, and executing waypoint navigation."
-          data-details-tech="Pixhawk, IMU Sensors, PID Control, GPS, ESC, BLDC Motors, PX4 Autopilot, QGroundControl"
-          data-details-bullets="Earned highest scoring Award of Honor out of all bootcamp participants;Programmed multi-sensor fusion algorithms combining accelerometer, gyroscope, and magnetometer inputs;Optimized roll, pitch, and yaw PID loops achieving stable hover under artificial wind resistance;Simulated autonomous waypoint flights adhering to DGCA regulations and flight corridors">
+        <div class="project-body">
           <div class="project-header">
             <div class="project-icon-wrap">🚁</div>
             <div class="project-meta">
               <span class="project-date">Aug 2025</span>
-              <span class="project-org">SwaYaan & MeitY</span>
+              <span class="project-org">SwaYaan &amp; MeitY</span>
             </div>
           </div>
+
           <h3 class="project-title">Drone Flight Technology Bootcamp</h3>
-          <p class="project-desc">Under Ministry of Electronics & IT: worked on quadcopter architecture, flight
-            stabilization, and autonomous flight concepts using Pixhawk flight controller.</p>
+          <p class="project-desc">
+            Quadcopter architecture, Pixhawk flight stabilization, IMU/GPS sensor fusion, roll-pitch-yaw PID tuning, and autonomous waypoint missions under MeitY &amp; SwaYaan.
+          </p>
+
           <div class="project-tech">
-            <span>Pixhawk</span><span>IMU Sensors</span><span>PID Control</span><span>GPS</span><span>ESC/BLDC</span>
+            <span>Pixhawk</span>
+            <span>IMU Fusion</span>
+            <span>PID Control</span>
+            <span>ESC / BLDC</span>
+            <span>GPS</span>
+            <span>DGCA</span>
           </div>
+
           <div class="project-bullets">
-            <div class="bullet">🏆 Award of Honor – Highest Score</div>
-            <div class="bullet">✅ IMU-based sensor fusion (gyro, accel, magnetometer)</div>
-            <div class="bullet">✅ PID flight stabilization for roll, pitch, yaw</div>
-            <div class="bullet">✅ Waypoint navigation & DGCA compliance</div>
+            <div class="bullet">🏆 Highest scorer — Award of Honor</div>
+            <div class="bullet">✅ Gyro, accel, magnetometer &amp; GPS sensor fusion</div>
+            <div class="bullet">✅ Roll, pitch &amp; yaw PID stabilization &amp; waypoint flight</div>
           </div>
-          <button class="project-details-btn">View Details &rarr;</button>
+
+          <div class="project-card-actions">
+            <button class="project-details-btn" type="button">View Details &rarr;</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: Quantum Machine Learning -->
+      <article
+        class="project-card glass-card reveal"
+        data-category="ai-ml quantum"
+        data-details-icon="⚛️"
+        data-details-image="/images/projects/quantum-ml.jpg"
+        data-details-date="Dec 2024"
+        data-details-org="Python · Qiskit · Quantum Computing · Scikit-learn"
+        data-details-title="Quantum Machine Learning — Quantum SVM, KNN & Neural Networks"
+        data-details-desc="Implemented and benchmarked quantum machine learning algorithms using IBM Qiskit and quantum circuit simulation, exploring hybrid quantum-classical pipelines, quantum kernel methods, similarity estimation, and variational circuits."
+        data-details-tech="Python, IBM Qiskit, ZZFeatureMap, FidelityQuantumKernel, Quantum SVM, Quantum KNN, SWAP-Test, Variational Quantum Classifiers (VQC), Scikit-learn"
+        data-details-link="https://drive.google.com/drive/folders/1GavRvVgQWoYV2-B-nk8QJlxdS6vGNFCp"
+        data-details-link-label="View Certificate ↗"
+        data-details-bullets="Implemented quantum machine learning algorithms using IBM Qiskit and quantum circuit simulation.;Developed Quantum Support Vector Machines (QSVM) using ZZFeatureMap and FidelityQuantumKernel for classification tasks.;Experimented with Quantum K-Nearest Neighbors (QKNN), SWAP-test similarity estimation, and Variational Quantum Classifiers (VQC).;Explored hybrid quantum-classical learning workflows, quantum feature encoding strategies, and parameterized circuit optimization."
+      >
+        <div class="project-media" role="button" tabindex="0" aria-label="View details for Quantum Machine Learning Implementations">
+          <img
+            src="/images/projects/quantum-ml.jpg"
+            alt="3D visualization of a quantum machine learning Bloch sphere and entangled quantum circuits"
+            loading="lazy"
+          />
         </div>
 
-        <!-- Project 3 -->
-        <div class="project-card glass-card reveal" data-category="robotics" data-details-icon="🦾"
-          data-details-date="May 2025" data-details-org="Thapar Institute"
-          data-details-title="Robotic Arm & MATLAB Simulation"
-          data-details-desc="Developed kinematic control software and 3D simulation for a multi-degree-of-freedom robotic arm. By programming forward and inverse kinematics using Denavit-Hartenberg parameters in MATLAB, the system determines the required joint angles to position the robotic end-effector precisely."
-          data-details-tech="MATLAB, Simscape Multibody, Robotics System Toolbox, Kinematics, Control Algorithms"
-          data-details-bullets="Modeled 3D joints and rigid bodies using Simscape for physically accurate motion;Implemented inverse kinematics algorithms with matrix Jacobian method for smooth trajectories;Designed graphical user interface (GUI) to manipulate joint parameters and view real-time state feedback;Tested pick-and-place trajectories avoiding workspace obstacles in simulated environments">
+        <div class="project-body">
           <div class="project-header">
-            <div class="project-icon-wrap">🦾</div>
+            <div class="project-icon-wrap">⚛️</div>
             <div class="project-meta">
-              <span class="project-date">May 2025</span>
-              <span class="project-org">Thapar Institute</span>
+              <span class="project-date">Dec 2024</span>
+              <span class="project-org">IBM Qiskit · Quantum ML</span>
             </div>
           </div>
-          <h3 class="project-title">Robotic Arm & MATLAB Simulation</h3>
-          <p class="project-desc">Developed a robotic arm and advanced simulation project using MATLAB with advanced
-            programming for robotic control algorithms.</p>
-          <div class="project-tech">
-            <span>MATLAB</span><span>Robotics</span><span>Simulation</span><span>Control Systems</span>
-          </div>
-          <div class="project-bullets">
-            <div class="bullet">✅ Robotic arm simulation using MATLAB</div>
-            <div class="bullet">✅ Advanced kinematics & control programming</div>
-          </div>
-          <button class="project-details-btn">View Details &rarr;</button>
-        </div>
 
-        <!-- Project 4 -->
-        <div class="project-card glass-card reveal" data-category="iot embedded" data-details-icon="🏠"
-          data-details-date="Feb 2025" data-details-org="Thapar Institute"
-          data-details-title="IoT Based Home Automation"
-          data-details-desc="An end-to-end Smart Home Automation platform leveraging the low-power ESP32 microcontroller to interface with relay modules, temperature sensors, and smart switches. Devices publish and subscribe to state updates over MQTT to a centralized Node.js hub, enabling real-time remote controls via a custom dashboard."
-          data-details-tech="ESP32, Node.js, MQTT, WebSockets, HTML5, CSS3, C++, Sensors (DHT22, LDR)"
-          data-details-bullets="Created a responsive web dashboard for monitoring energy usage and toggle appliances in real-time;Integrated MQTT protocol for ultra-fast, low-overhead device status updates with QoS level 1;Developed a fallback mode where switches operate locally via physical interrupts if Wi-Fi drops;Implemented secure TLS encryption for all device-to-broker communication">
-          <div class="project-header">
-            <div class="project-icon-wrap">🏠</div>
-            <div class="project-meta">
-              <span class="project-date">Feb 2025</span>
-              <span class="project-org">Thapar Institute</span>
-            </div>
-          </div>
-          <h3 class="project-title">IoT Based Home Automation</h3>
-          <p class="project-desc">Developed an IoT system for home automation using ESP32 with user-friendly smart home
-            management interfaces.</p>
-          <div class="project-tech">
-            <span>ESP32</span><span>IoT</span><span>MQTT</span><span>Node.js</span><span>UI/UX</span>
-          </div>
-          <div class="project-bullets">
-            <div class="bullet">✅ IoT-based smart home control system</div>
-            <div class="bullet">✅ User-friendly interface for device management</div>
-          </div>
-          <button class="project-details-btn">View Details &rarr;</button>
-        </div>
+          <h3 class="project-title">Quantum ML — Quantum SVM, KNN &amp; Neural Networks</h3>
+          <p class="project-desc">
+            Quantum machine learning implementations in IBM Qiskit featuring ZZFeatureMap QSVM, SWAP-test Quantum KNN, and Variational Quantum Classifiers.
+          </p>
 
-        <!-- Project 5 -->
-        <div class="project-card glass-card reveal" data-category="iot embedded" data-details-icon="🔒"
-          data-details-date="Jul 2024" data-details-org="Thapar Institute"
-          data-details-title="Smart Home Security System"
-          data-details-desc="Designed and constructed a high-reliability hardware security framework using Arduino. The system coordinates multiple passive infrared (PIR) motion sensors, magnetic door-reed switches, and an ultrasonic sensor to detect intrusions, instantly firing alerts via GSM and sound sirens."
-          data-details-tech="Arduino UNO, GSM Module (SIM800L), PIR Motion Sensors, Ultrasonic Sensors, LCD, Embedded C++"
-          data-details-bullets="Programmed automated SMS alarms dispatching alert messages within 1.5 seconds;Engineered a keypad password entry lock system with non-volatile EEPROM state retention;Optimized low-power sleep states of sensors to extend overall standby battery life;Created custom PCB layout in EAGLE to consolidate breadboard wiring into a sturdy shield">
-          <div class="project-header">
-            <div class="project-icon-wrap">🔒</div>
-            <div class="project-meta">
-              <span class="project-date">Jul 2024</span>
-              <span class="project-org">Thapar Institute</span>
-            </div>
-          </div>
-          <h3 class="project-title">Smart Home Security System</h3>
-          <p class="project-desc">Built a smart home security system using Arduino with reliable threat detection and
-            notification mechanisms.</p>
           <div class="project-tech">
-            <span>Arduino</span><span>Sensors</span><span>PIR</span><span>GSM</span><span>C++</span>
+            <span>Qiskit</span>
+            <span>QSVM</span>
+            <span>QKNN</span>
+            <span>VQC</span>
+            <span>Scikit-learn</span>
+            <span>Python</span>
           </div>
-          <div class="project-bullets">
-            <div class="bullet">✅ Intrusion detection & alert notifications</div>
-            <div class="bullet">✅ Reliable real-time security monitoring</div>
-          </div>
-          <button class="project-details-btn">View Details &rarr;</button>
-        </div>
 
-        <!-- Project 6 -->
-        <div class="project-card glass-card reveal" data-category="embedded" data-details-icon="⚡"
-          data-details-date="Aug 2023" data-details-org="Thapar Institute"
-          data-details-title="Arduino Based Embedded System"
-          data-details-desc="A multi-purpose microcontroller development system demonstrating real-time sensor polling, feedback loops, and actuator controls. This educational project acts as a modular sensor station, gathering ambient environment data and driving cooling fans and warning buzzers."
-          data-details-tech="Arduino, C/C++, I2C Display, Temperature Sensors, Pulse-Width Modulation (PWM)"
-          data-details-bullets="Interfaced high-density I2C liquid crystal display (LCD) for real-time telemetry;Developed PWM control algorithms to modulate motor/fan speeds depending on actual sensor readings;Configured watchdog timers and hardware interrupts for high-reliability long-running operation;Created a modular hardware test bench allowing rapid hot-swapping of secondary sensors">
-          <div class="project-header">
-            <div class="project-icon-wrap">⚡</div>
-            <div class="project-meta">
-              <span class="project-date">Aug 2023</span>
-              <span class="project-org">Thapar Institute</span>
-            </div>
-          </div>
-          <h3 class="project-title">Arduino Based Embedded System</h3>
-          <p class="project-desc">Designed and created an Arduino-based embedded system project focused on real-time
-            monitoring and control.</p>
-          <div class="project-tech">
-            <span>Arduino</span><span>Embedded C</span><span>Sensors</span><span>Real-time</span>
-          </div>
           <div class="project-bullets">
-            <div class="bullet">✅ Real-time monitoring & control system</div>
-            <div class="bullet">✅ Modular embedded hardware design</div>
+            <div class="bullet">✅ QSVM via ZZFeatureMap &amp; FidelityQuantumKernel</div>
+            <div class="bullet">✅ Quantum KNN with SWAP-test similarity estimation</div>
+            <div class="bullet">✅ Variational Quantum Classifiers &amp; circuit optimization</div>
           </div>
-          <button class="project-details-btn">View Details &rarr;</button>
-        </div>
 
-      </div>
+          <div class="project-card-actions">
+            <button class="project-details-btn" type="button">View Details &rarr;</button>
+          </div>
+        </div>
+      </article>
     </div>
-  </section>
-
-  
+  </div>
+</section>

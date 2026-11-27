@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
 import About from '../components/About.astro';
+import Experience from '../components/Experience.astro';
 import Skills from '../components/Skills.astro';
 import Projects from '../components/Projects.astro';
 import GitHub from '../components/GitHub.astro';
@@ -16,13 +17,16 @@ import ProjectModal from '../components/ProjectModal.astro';
   <div id="scroll-progress-bar"></div>
 
   <Navbar />
-  <Hero />
-  <About />
-  <Skills />
-  <Projects />
-  <GitHub />
-  <Certifications />
-  <Contact />
+  <main>
+    <Hero />
+    <About />
+    <Experience />
+    <Skills />
+    <Projects />
+    <GitHub />
+    <Certifications />
+    <Contact />
+  </main>
   <Footer />
   <ProjectModal />
 </Layout>

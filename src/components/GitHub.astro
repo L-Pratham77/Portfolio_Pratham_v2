@@ -1,62 +1,91 @@
 <!-- GitHub Section -->
-  <section id="github" class="github-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">OPEN SOURCE</span>
-        <h2 class="section-title">GitHub Repositories</h2>
-        <div class="section-line"></div>
-      </div>
+<section id="github" class="github-section section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">OPEN SOURCE</span>
+      <h2 class="section-title">GitHub Repositories</h2>
+      <div class="section-line"></div>
+    </div>
 
-      <!-- GitHub Profile Stats -->
-      <div class="github-profile glass-card reveal">
-        <img src="https://avatars.githubusercontent.com/u/68536590?v=4" alt="GitHub Avatar" class="gh-avatar"
-          onerror="this.src='https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png'">
+    <!-- GitHub Profile Card -->
+    <div class="github-profile glass-card reveal">
+      <div class="gh-profile-top">
+        <img
+          src="https://avatars.githubusercontent.com/u/68536590?v=4"
+          alt="Pratham Sharma GitHub Avatar"
+          class="gh-avatar"
+          id="gh-avatar-img"
+          onerror="this.src='/Plight.png'"
+        />
         <div class="gh-profile-info">
-          <h3 class="gh-name">L-Pratham77</h3>
-          <p class="gh-bio">Electronics & Instrumentation Engineer | Robotics | AI/ML | IoT</p>
-          <a href="https://github.com/L-Pratham77" target="_blank" class="gh-link-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-              <path
-                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+          <div class="gh-name-row">
+            <h3 class="gh-name" id="gh-display-name">L-Pratham77</h3>
+            <span class="gh-status-pill" id="gh-status-pill">Live Sync</span>
+          </div>
+          <p class="gh-bio" id="gh-bio-text">
+            Electronics Instrumentation &amp; Control · Robotics · STM32 Embedded · Explainable &amp; Quantum AI
+          </p>
+          <a href="https://github.com/L-Pratham77" target="_blank" rel="noopener noreferrer" class="gh-link-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
             </svg>
-            View GitHub Profile
+            View GitHub Profile ↗
           </a>
         </div>
         <div class="gh-stats">
           <div class="gh-stat" id="gh-repos-count">
-            <span class="gh-stat-num">–</span>
-            <span class="gh-stat-label">Repos</span>
+            <span class="gh-stat-num">60</span>
+            <span class="gh-stat-label">Public Repos</span>
           </div>
-          <div class="gh-stat" id="gh-followers-count">
+          <div class="gh-stat" id="gh-stars-count">
             <span class="gh-stat-num">–</span>
-            <span class="gh-stat-label">Followers</span>
+            <span class="gh-stat-label">Total Stars</span>
           </div>
-          <div class="gh-stat" id="gh-following-count">
+          <div class="gh-stat" id="gh-langs-count">
             <span class="gh-stat-num">–</span>
-            <span class="gh-stat-label">Following</span>
+            <span class="gh-stat-label">Languages</span>
           </div>
         </div>
       </div>
 
-      <!-- Filter Buttons -->
-      <div class="gh-filters">
-        <button class="gh-filter-btn active" data-lang="all">All</button>
-        <button class="gh-filter-btn" data-lang="Python">Python</button>
-        <button class="gh-filter-btn" data-lang="JavaScript">JavaScript</button>
-        <button class="gh-filter-btn" data-lang="HTML">HTML</button>
-        <button class="gh-filter-btn" data-lang="CSS">CSS</button>
-        <button class="gh-filter-btn" data-lang="C++">C++</button>
+      <!-- Language Distribution Bar -->
+      <div class="gh-lang-breakdown" id="gh-lang-breakdown" aria-label="Repository language distribution">
+        <div class="gh-lang-bar" id="gh-lang-bar"></div>
+        <div class="gh-lang-legend" id="gh-lang-legend"></div>
       </div>
-
-      <!-- GitHub Repos Grid -->
-      <div class="gh-repos-grid" id="gh-repos-grid">
-        <div class="gh-loading">
-          <div class="loading-spinner"></div>
-          <p>Fetching repositories from GitHub...</p>
-        </div>
-      </div>
-
     </div>
-  </section>
 
-  
+    <!-- Search, Sort & Language Filter Toolbar -->
+    <div class="gh-toolbar reveal">
+      <div class="gh-filters" id="gh-filters" role="group" aria-label="Filter repositories by language">
+        <button class="gh-filter-btn active" data-lang="all" type="button">All</button>
+      </div>
+      <div class="gh-controls">
+        <div class="gh-search-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+          </svg>
+          <input type="search" id="gh-search" class="gh-search-input" placeholder="Search repositories..." aria-label="Search repositories" />
+        </div>
+        <select id="gh-sort" class="gh-sort-select" aria-label="Sort repositories">
+          <option value="updated">Recently Updated</option>
+          <option value="stars">Most Starred</option>
+          <option value="name">Name (A–Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- GitHub Repos Grid -->
+    <div class="gh-repos-grid" id="gh-repos-grid">
+      <div class="gh-loading">
+        <div class="loading-spinner"></div>
+        <p>Fetching repositories from GitHub...</p>
+      </div>
+    </div>
+
+    <!-- Pagination / Load More -->
+    <div class="gh-footer-actions" id="gh-footer-actions" style="display:none;">
+      <button type="button" class="btn btn-secondary" id="gh-load-more">Show More Repositories</button>
+    </div>
+  </div>
+</section>
